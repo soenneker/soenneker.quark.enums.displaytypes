@@ -1,6 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
         <TargetFramework>net11.0</TargetFramework>
+        <!-- Keep runtime async disabled because this library is used directly or indirectly by Blazor. -->
         <IsAotCompatible>true</IsAotCompatible>
         <EnumValuesInlining>NoInlining</EnumValuesInlining>
         <Nullable>enable</Nullable>
@@ -48,6 +49,6 @@
     </ItemGroup>
 
     <ItemGroup>
-    <PackageReference Include="Soenneker.Gen.EnumValues" Version="11.0.73" />
+    <PackageReference Include="Soenneker.Gen.EnumValues" Version="11.0.74" />
     </ItemGroup>
 </Project>
